@@ -387,4 +387,4 @@ cd mobile && flutter analyze && flutter test
 - условия действуют бессрочно, весь срок действия исключительного права
 - сторонние библиотеки, исходные веса моделей и наборы данных остаются под своими лицензиями (MIT, Apache-2.0 и другими, см. разделы «Модели» и «Данные»)
 
-Для разрешения на использование - [@coder-smookki](https://github.com/coder-smookki).
+Для разрешения на использование - [Telegram @smokkkkiiii](https://t.me/smokkkkiiii) или [smookki@yandex.ru](mailto:smookki@yandex.ru).
